@@ -1,0 +1,34 @@
+running develop
+running egg_info
+creating car_physics.egg-info
+writing car_physics.egg-info/PKG-INFO
+writing dependency_links to car_physics.egg-info/dependency_links.txt
+writing entry points to car_physics.egg-info/entry_points.txt
+writing requirements to car_physics.egg-info/requires.txt
+writing top-level names to car_physics.egg-info/top_level.txt
+writing manifest file 'car_physics.egg-info/SOURCES.txt'
+reading manifest file 'car_physics.egg-info/SOURCES.txt'
+writing manifest file 'car_physics.egg-info/SOURCES.txt'
+running build_ext
+Creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages/car-physics.egg-link (link to .)
+Installing physics_node script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+Installing precompute_sim script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+
+Installed /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics
+running symlink_data
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/ament_index
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/ament_index/resource_index
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/ament_index/resource_index/packages
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/resource/car_physics -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/ament_index/resource_index/packages
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/package.xml -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/launch
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/launch/display.launch.py -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/launch
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/launch/gazebo.launch.py -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/launch
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/urdf
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/urdf/car.urdf.xacro -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/urdf
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/worlds
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/worlds/car_world.world -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/worlds
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/rviz
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/rviz/car.rviz -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/rviz
+creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/scripts
+symbolically linking /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/scripts/generate_road_heightmap.py -> /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/scripts

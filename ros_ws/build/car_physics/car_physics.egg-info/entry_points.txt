@@ -1,0 +1,3 @@
+[console_scripts]
+physics_node = car_physics.physics_node:main
+precompute_sim = car_physics.precompute_sim:main

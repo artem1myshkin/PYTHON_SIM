@@ -1,0 +1,125 @@
+[0.000000] (-) TimerEvent: {}
+[0.001215] (car_physics) JobQueued: {'identifier': 'car_physics', 'dependencies': OrderedDict()}
+[0.001791] (car_physics) JobStarted: {'identifier': 'car_physics'}
+[0.098370] (-) TimerEvent: {}
+[0.202801] (-) TimerEvent: {}
+[0.304156] (-) TimerEvent: {}
+[0.407182] (-) TimerEvent: {}
+[0.511555] (-) TimerEvent: {}
+[0.614131] (-) TimerEvent: {}
+[0.717280] (-) TimerEvent: {}
+[0.820534] (-) TimerEvent: {}
+[0.923304] (-) TimerEvent: {}
+[1.026703] (-) TimerEvent: {}
+[1.129380] (-) TimerEvent: {}
+[1.232269] (-) TimerEvent: {}
+[1.336750] (-) TimerEvent: {}
+[1.439740] (-) TimerEvent: {}
+[1.544165] (-) TimerEvent: {}
+[1.646624] (-) TimerEvent: {}
+[1.749872] (-) TimerEvent: {}
+[1.854575] (-) TimerEvent: {}
+[1.959344] (-) TimerEvent: {}
+[2.062412] (-) TimerEvent: {}
+[2.166458] (-) TimerEvent: {}
+[2.270890] (-) TimerEvent: {}
+[2.373717] (-) TimerEvent: {}
+[2.478065] (-) TimerEvent: {}
+[2.582452] (-) TimerEvent: {}
+[2.686810] (-) TimerEvent: {}
+[2.789804] (-) TimerEvent: {}
+[2.894213] (-) TimerEvent: {}
+[2.998519] (-) TimerEvent: {}
+[3.101744] (-) TimerEvent: {}
+[3.202892] (-) TimerEvent: {}
+[3.307173] (-) TimerEvent: {}
+[3.411588] (-) TimerEvent: {}
+[3.514421] (-) TimerEvent: {}
+[3.617486] (-) TimerEvent: {}
+[3.720631] (-) TimerEvent: {}
+[3.824021] (-) TimerEvent: {}
+[3.928597] (-) TimerEvent: {}
+[4.031909] (-) TimerEvent: {}
+[4.135043] (-) TimerEvent: {}
+[4.237773] (-) TimerEvent: {}
+[4.342070] (-) TimerEvent: {}
+[4.444934] (-) TimerEvent: {}
+[4.547980] (-) TimerEvent: {}
+[4.650354] (-) TimerEvent: {}
+[4.754761] (-) TimerEvent: {}
+[4.858148] (-) TimerEvent: {}
+[4.960679] (-) TimerEvent: {}
+[5.062756] (-) TimerEvent: {}
+[5.165317] (-) TimerEvent: {}
+[5.269855] (-) TimerEvent: {}
+[5.373385] (-) TimerEvent: {}
+[5.477988] (-) TimerEvent: {}
+[5.582387] (-) TimerEvent: {}
+[5.660727] (car_physics) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/build', '--no-deps', 'symlink_data'], 'cwd': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'artswag123', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/artswag123', 'OLDPWD': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'artswag123', 'NAME': 'DESKTOP-7HK2B1R', 'WSL_INTEROP': '/run/WSL/306_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.7.7-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WireGuard/:/mnt/c/Program Files/PuTTY/:/mnt/c/gradle-8.13/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Go/bin:/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/:/mnt/c/Users/Артём/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Артём/AppData/Local/GitHubDesktop/bin:/mnt/c/Program Files/JetBrains/PyCharm 2023.3.2/bin:/mnt/c/Users/Артём/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/Артём/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/WebStorm 2024.1/bin:/mnt/c/Windows/Microsoft.NET/Framework/v4.0.30319/csc.exe:/mnt/c/Users/Артём/yandex-cloud/bin:/mnt/c/Users/Артём/AppData/Local/JetBrains/Toolbox/scripts:/mnt/c/Users/Артём/go/bin:/mnt/c/Users/Артём/AppData/Local/AnthropicClaude:/mnt/c/Program Files/PostgreSQL/16/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}, 'shell': False}
+[5.682564] (-) TimerEvent: {}
+[5.784982] (-) TimerEvent: {}
+[5.888828] (-) TimerEvent: {}
+[5.993248] (-) TimerEvent: {}
+[6.094356] (-) TimerEvent: {}
+[6.198757] (-) TimerEvent: {}
+[6.301824] (-) TimerEvent: {}
+[6.406534] (-) TimerEvent: {}
+[6.510962] (-) TimerEvent: {}
+[6.615304] (-) TimerEvent: {}
+[6.718250] (-) TimerEvent: {}
+[6.821164] (-) TimerEvent: {}
+[6.925805] (-) TimerEvent: {}
+[7.030340] (-) TimerEvent: {}
+[7.133282] (-) TimerEvent: {}
+[7.237932] (-) TimerEvent: {}
+[7.258339] (car_physics) StdoutLine: {'line': b'running develop\n'}
+[7.340362] (-) TimerEvent: {}
+[7.443803] (-) TimerEvent: {}
+[7.547325] (-) TimerEvent: {}
+[7.649548] (-) TimerEvent: {}
+[7.754061] (-) TimerEvent: {}
+[7.857451] (-) TimerEvent: {}
+[7.961865] (-) TimerEvent: {}
+[8.064195] (-) TimerEvent: {}
+[8.161924] (car_physics) StdoutLine: {'line': b'running egg_info\n'}
+[8.164385] (-) TimerEvent: {}
+[8.203368] (car_physics) StdoutLine: {'line': b'writing car_physics.egg-info/PKG-INFO\n'}
+[8.211344] (car_physics) StdoutLine: {'line': b'writing dependency_links to car_physics.egg-info/dependency_links.txt\n'}
+[8.217679] (car_physics) StdoutLine: {'line': b'writing entry points to car_physics.egg-info/entry_points.txt\n'}
+[8.223158] (car_physics) StdoutLine: {'line': b'writing requirements to car_physics.egg-info/requires.txt\n'}
+[8.227953] (car_physics) StdoutLine: {'line': b'writing top-level names to car_physics.egg-info/top_level.txt\n'}
+[8.264970] (-) TimerEvent: {}
+[8.367254] (-) TimerEvent: {}
+[8.453821] (car_physics) StdoutLine: {'line': b"reading manifest file 'car_physics.egg-info/SOURCES.txt'\n"}
+[8.467840] (-) TimerEvent: {}
+[8.572175] (-) TimerEvent: {}
+[8.660542] (car_physics) StdoutLine: {'line': b"writing manifest file 'car_physics.egg-info/SOURCES.txt'\n"}
+[8.672673] (-) TimerEvent: {}
+[8.725769] (car_physics) StdoutLine: {'line': b'running build_ext\n'}
+[8.727357] (car_physics) StdoutLine: {'line': b'Creating /mnt/c/Users/\xd0\x90\xd1\x80\xd1\x82\xd1\x91\xd0\xbc/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages/car-physics.egg-link (link to .)\n'}
+[8.762960] (car_physics) StdoutLine: {'line': b'Installing physics_node script to /mnt/c/Users/\xd0\x90\xd1\x80\xd1\x82\xd1\x91\xd0\xbc/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics\n'}
+[8.773091] (-) TimerEvent: {}
+[8.798219] (car_physics) StdoutLine: {'line': b'Installing precompute_sim script to /mnt/c/Users/\xd0\x90\xd1\x80\xd1\x82\xd1\x91\xd0\xbc/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics\n'}
+[8.851734] (car_physics) StdoutLine: {'line': b'\n'}
+[8.853795] (car_physics) StdoutLine: {'line': b'Installed /mnt/c/Users/\xd0\x90\xd1\x80\xd1\x82\xd1\x91\xd0\xbc/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics\n'}
+[8.859836] (car_physics) StdoutLine: {'line': b'running symlink_data\n'}
+[8.873552] (-) TimerEvent: {}
+[8.977294] (-) TimerEvent: {}
+[9.082346] (-) TimerEvent: {}
+[9.187235] (-) TimerEvent: {}
+[9.291896] (-) TimerEvent: {}
+[9.395046] (-) TimerEvent: {}
+[9.497380] (-) TimerEvent: {}
+[9.595984] (car_physics) CommandEnded: {'returncode': 0}
+[9.604596] (-) TimerEvent: {}
+[9.713421] (-) TimerEvent: {}
+[9.818201] (-) TimerEvent: {}
+[9.921996] (-) TimerEvent: {}
+[10.026534] (-) TimerEvent: {}
+[10.128622] (-) TimerEvent: {}
+[10.233499] (-) TimerEvent: {}
+[10.336418] (-) TimerEvent: {}
+[10.440822] (-) TimerEvent: {}
+[10.540313] (car_physics) JobEnded: {'identifier': 'car_physics', 'rc': 0}
+[10.554732] (-) TimerEvent: {}
+[10.555255] (-) EventReactorShutdown: {}

@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing car_physics.egg-info/PKG-INFO
+writing dependency_links to car_physics.egg-info/dependency_links.txt
+writing entry points to car_physics.egg-info/entry_points.txt
+writing requirements to car_physics.egg-info/requires.txt
+writing top-level names to car_physics.egg-info/top_level.txt
+reading manifest file 'car_physics.egg-info/SOURCES.txt'
+writing manifest file 'car_physics.egg-info/SOURCES.txt'
+running build_ext
+Creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages/car-physics.egg-link (link to .)
+Installing physics_node script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+Installing precompute_sim script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+
+Installed /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics
+running symlink_data

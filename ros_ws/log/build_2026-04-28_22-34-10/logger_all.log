@@ -1,0 +1,133 @@
+[0.871s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'car_physics', '--symlink-install']
+[0.871s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['car_physics'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f3718a0f6b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f3718a0f4d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f3718a0f4d0>>)
+[1.066s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.067s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.067s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.068s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.068s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.068s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.069s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws'
+[1.071s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.071s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.073s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.074s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.076s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.076s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.162s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.166s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.170s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.170s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.172s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.179s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.179s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.180s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.184s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.185s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.187s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.189s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.192s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.192s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.193s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.202s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extensions ['ignore', 'ignore_ament_install']
+[1.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extension 'ignore'
+[1.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extension 'ignore_ament_install'
+[1.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extensions ['colcon_pkg']
+[1.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extension 'colcon_pkg'
+[1.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extensions ['colcon_meta']
+[1.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extension 'colcon_meta'
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extensions ['ros']
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_physics) by extension 'ros'
+[1.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/car_physics' with type 'ros.ament_python' and name 'car_physics'
+[1.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.384s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.452s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install
+[1.455s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 289 installed packages in /opt/ros/jazzy
+[1.456s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.561s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_args' from command line to 'None'
+[1.562s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_target' from command line to 'None'
+[1.563s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.563s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_clean_cache' from command line to 'False'
+[1.563s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_clean_first' from command line to 'False'
+[1.564s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'cmake_force_configure' from command line to 'False'
+[1.564s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'ament_cmake_args' from command line to 'None'
+[1.565s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'catkin_cmake_args' from command line to 'None'
+[1.565s] Level 5:colcon.colcon_core.verb:set package 'car_physics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.566s] DEBUG:colcon.colcon_core.verb:Building package 'car_physics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics', 'merge_install': False, 'path': '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/src/car_physics', 'symlink_install': True, 'test_result_base': None}
+[1.567s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.569s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.569s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/src/car_physics' with build type 'ament_python'
+[1.570s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_physics', 'ament_prefix_path')
+[1.598s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.599s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/ament_prefix_path.ps1'
+[1.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/ament_prefix_path.dsv'
+[1.644s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/ament_prefix_path.sh'
+[1.666s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.667s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.806s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/src/car_physics'
+[2.806s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.807s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.629s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics': PYTHONPATH=/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/build --no-deps symlink_data
+[10.148s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_physics', 'pythonpath_develop')
+[10.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/share/car_physics/hook/pythonpath_develop.ps1'
+[10.151s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics' returned '0': PYTHONPATH=/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/build --no-deps symlink_data
+[10.173s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/share/car_physics/hook/pythonpath_develop.dsv'
+[10.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/share/car_physics/hook/pythonpath_develop.sh'
+[10.240s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics' for CMake module files
+[10.379s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics' for CMake config files
+[10.608s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib'
+[10.615s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/bin'
+[10.617s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/pkgconfig/car_physics.pc'
+[10.620s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages'
+[10.625s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_physics', 'pythonpath')
+[10.626s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/pythonpath.ps1'
+[10.646s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/pythonpath.dsv'
+[10.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/hook/pythonpath.sh'
+[10.692s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/bin'
+[10.694s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_physics)
+[10.695s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/package.ps1'
+[10.719s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/package.dsv'
+[10.738s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/package.sh'
+[10.758s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/package.bash'
+[10.776s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/car_physics/package.zsh'
+[10.796s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/share/colcon-core/packages/car_physics)
+[10.811s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[10.812s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[10.813s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[10.814s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[10.947s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[10.947s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[10.948s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[10.948s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[10.956s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[10.956s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[10.957s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/local_setup.ps1'
+[10.967s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/_local_setup_util_ps1.py'
+[10.978s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/setup.ps1'
+[11.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/local_setup.sh'
+[11.011s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/_local_setup_util_sh.py'
+[11.021s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/setup.sh'
+[11.041s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/local_setup.bash'
+[11.049s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/setup.bash'
+[11.068s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/local_setup.zsh'
+[11.077s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/setup.zsh'

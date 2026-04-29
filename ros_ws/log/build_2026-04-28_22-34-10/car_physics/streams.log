@@ -1,0 +1,18 @@
+[5.054s] Invoking command in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics': PYTHONPATH=/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/build --no-deps symlink_data
+[6.663s] running develop
+[7.406s] running egg_info
+[7.446s] writing car_physics.egg-info/PKG-INFO
+[7.454s] writing dependency_links to car_physics.egg-info/dependency_links.txt
+[7.459s] writing entry points to car_physics.egg-info/entry_points.txt
+[7.465s] writing requirements to car_physics.egg-info/requires.txt
+[7.469s] writing top-level names to car_physics.egg-info/top_level.txt
+[7.712s] reading manifest file 'car_physics.egg-info/SOURCES.txt'
+[7.892s] writing manifest file 'car_physics.egg-info/SOURCES.txt'
+[7.958s] running build_ext
+[7.961s] Creating /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages/car-physics.egg-link (link to .)
+[8.023s] Installing physics_node script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+[8.069s] Installing precompute_sim script to /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/car_physics
+[8.120s] 
+[8.122s] Installed /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics
+[8.128s] running symlink_data
+[8.576s] Invoked command in '/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics' returned '0': PYTHONPATH=/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/install/car_physics/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/Артём/PycharmProjects/PYTHON_SIM/ros_ws/build/car_physics/build --no-deps symlink_data
